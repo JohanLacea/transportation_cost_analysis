@@ -5,9 +5,9 @@ Transportation costs can be difficult to track when invoices arrive after shipme
 
 The work brings together three assignments. A three-minute story and storyboard identifies the business problem and establishes how best to communicate it. A Python notebook explores shipment activity, invoice delays, and cost trends. A Power BI report presents the analysis through interactive chart, filters, and a forecast view.
 
-The sections below connect the original story with the analysis and report demonstrations. Supporting data, code, charts, and Power BI report file are included in this repository. 
+The sections below connect the original story with the analysis and report demonstrations. Supporting data, code, charts, and Power BI report file are included in this repository. Monthly recorded costs show repeated rises and drops across several shipping methods. These patterns provide starting points for investigation, while invoice delay analysis helps assess the timing of cost visibility.
 
-## The Business Story
+## Step 1: Define the Business Problem
 The starting question was how to give decision-makers a clearer picture of transportation costs when invoices arrive after shipping. The three-minute story explains why this matters, while the storyboard organizes the message into a sequence that guides the analysis and presentation.
 
 ### Three-Minute Story
@@ -25,7 +25,13 @@ This visibility would give ResMed a more complete view of transportation spendin
 ![Storyboard outlining the transportation-cost story](plots/storyboard.png)
 *Figure 1. The storyboard developed for Assignment 1 to organize the business problem and planned presentation.*
 
-## Python Analysis
+## Step 2: Prepare the Data for Analysis
+
+Prepare the transportation records by checking missing categories, numeric values, and date fields. In Python, convert shipping and invoice dates into a format that supports calculating invoice delay.
+
+For the Power BI report, prepare the transportation, site, and division tables and establish the relationships needed for filtering and comparison. The Python and Power BI assignments use separate datasets, which are stored in their corresponding data folders.
+
+## Step 3: Examine Invoice Delays and Cost Trends
 The Python notebook examines transportation activity across sites, regions, and shipping methods. It also calculates the time between shipping and invoicing and explores how recorded costs change over time.
 
 ### Invoice Delay
@@ -37,7 +43,9 @@ Monthly recorded costs show repeating rises and drops across several shipping me
 ![Monthly transportation costs by shipping method](plots/monthly_invoice_mode.png)
 *Figure 3. Recorded invoice amounts totaled by shipping month and shipping method. Each panel uses a separate dollar scale.*
 
-## Power BI Report Demonstration
+The Python analysis establishes how invoice delays and recorded costs vary across the data. The Power BI report extends this exploration through interactive views that let users filter the records and investigate particular years and shipping methods.
+
+## Step 4: Build and Interactive Report
 The Power BI report lets users explore transportation costs and invoice delays through interactive charts and filters. Its pages provide an overview, examine invoice delays, and display cost forecasts by shipping method.
 
 ### Overview
@@ -56,6 +64,12 @@ The Power BI report lets users explore transportation costs and invoice delays t
 ![Power BI report with a filter applied](plots/powerbi_filtered.png)
 *Figure 7. A filtered view demonstrates how users can narrow the report to investigate a particular selection.*
 
+## Step 5: Interpret the Results and Next Steps
+
+The analysis connects invoice timing with the visibility of transportation spending. Costs grouped by shipping month describe when the related activity occurred, while invoice delays explain how long it took for those costs to become available.
+
+The report supports exploring historical spending and forecasts by shipping method. The broader proposal described in the story combining invoiced costs, estimates for uninvoiced shipments, and planned shipment costs—would require additional development and validation.
+
 ## Project Files
 The repository contains the source data, Python notebooks, exported charts, and Power BI report. 
 
@@ -67,6 +81,10 @@ The transportation datasets for Assignments 2 and 3 share the name `tr_data_22_2
 
 [Browse the supporting datasets](data/)
 
-## Professional Portfolio
+## Explore My Portfolio
 
-[Visit my professional portfolio](https://johanlacea.github.io/)
+[Professional Portfolio](https://johanlacea.github.io/)
+
+[How I Built My E-Portfolio](https://johanlacea.github.io/building-my-eportfolio/)
+
+[Inventory and Safety Stock Analysis](https://johanlacea.github.io/inventory_safety_stock/)
